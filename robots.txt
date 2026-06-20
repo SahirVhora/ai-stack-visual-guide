@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sahirvhora.github.io/ai-stack-visual-guide/sitemap.xml

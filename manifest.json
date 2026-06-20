@@ -1,0 +1,21 @@
+{
+  "name": "AI Stack Visual Guide",
+  "short_name": "AI Stack",
+  "description": "A visual, beginner-friendly guide to the modern AI stack.",
+  "start_url": "/ai-stack-visual-guide/",
+  "scope": "/ai-stack-visual-guide/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07101d",
+  "theme_color": "#07101d",
+  "lang": "en-GB",
+  "categories": ["education", "developer", "productivity", "technology"],
+  "icons": [
+    {
+      "src": "/ai-stack-visual-guide/favicon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
