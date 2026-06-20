@@ -73,26 +73,48 @@
 
     [data-theme="light"] {
       color-scheme: light;
-      --bg: #f5f8fc;
-      --bg-2: #edf2f9;
-      --panel: rgba(255, 255, 255, 0.94);
-      --panel-2: rgba(255, 255, 255, 0.98);
-      --card: rgba(255, 255, 255, 0.96);
-      --card-soft: rgba(243, 247, 253, 0.95);
-      --border: rgba(29, 78, 216, 0.12);
-      --text: #10203b;
-      --muted: #52657f;
-      --green: #047857;
-      --gold: #b7791f;
-      --blue: #2563eb;
-      --purple: #7c3aed;
-      --pink: #db2777;
-      --shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
-      --grid: linear-gradient(rgba(37, 99, 235, 0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 99, 235, 0.07) 1px, transparent 1px);
+      --bg: #f7f4ee;
+      --bg-2: #efe8dc;
+      --panel: rgba(255, 252, 247, 0.94);
+      --panel-2: rgba(255, 255, 252, 0.985);
+      --card: rgba(255, 255, 251, 0.97);
+      --card-soft: rgba(245, 239, 229, 0.92);
+      --border: rgba(123, 92, 51, 0.16);
+      --text: #1e1912;
+      --muted: #6f665b;
+      --green: #1a5c3a;
+      --gold: #9a5a12;
+      --blue: #1f4f95;
+      --purple: #6c4acb;
+      --pink: #b84d73;
+      --shadow: 0 10px 30px rgba(54, 36, 18, 0.08), 0 24px 64px rgba(91, 67, 36, 0.08);
+      --grid: linear-gradient(rgba(154, 90, 18, 0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(26, 92, 58, 0.05) 1px, transparent 1px);
+    }
+
+    [data-theme="light"] body {
+      background:
+        radial-gradient(circle at top left, rgba(251, 191, 36, 0.12), transparent 26%),
+        radial-gradient(circle at top right, rgba(26, 92, 58, 0.10), transparent 24%),
+        linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+    }
+
+    [data-theme="light"] body::before {
+      opacity: 0.14;
+      mask-image: linear-gradient(180deg, rgba(0,0,0,0.35), transparent 80%);
     }
 
     [data-theme="light"] .topbar {
-      background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(247,250,253,0.96));
+      background: linear-gradient(180deg, rgba(255,252,247,0.92), rgba(248,242,233,0.96));
+    }
+
+    [data-theme="light"] .shell,
+    [data-theme="light"] .hero,
+    [data-theme="light"] .nav-bar,
+    [data-theme="light"] .section,
+    [data-theme="light"] .faq,
+    [data-theme="light"] .quiz,
+    [data-theme="light"] .footer-card {
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05), 0 16px 40px rgba(84, 57, 26, 0.08);
     }
 
     [data-theme="light"] .toggle,
@@ -102,10 +124,10 @@
     [data-theme="light"] .quiz-button,
     [data-theme="light"] .accordion-button,
     [data-theme="light"] .cta {
-      background: rgba(255,255,255,0.92);
-      border-color: rgba(29, 78, 216, 0.16);
-      color: #10203b;
-      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.06);
+      background: rgba(255,252,247,0.94);
+      border-color: rgba(123, 92, 51, 0.16);
+      color: #1e1912;
+      box-shadow: 0 4px 14px rgba(91, 67, 36, 0.06);
     }
 
     [data-theme="light"] .toggle:hover,
@@ -115,46 +137,46 @@
     [data-theme="light"] .quiz-button:hover,
     [data-theme="light"] .accordion-button:hover,
     [data-theme="light"] .cta:hover {
-      background: #f3f8ff;
-      border-color: rgba(37, 99, 235, 0.26);
+      background: #f5ede1;
+      border-color: rgba(154, 90, 18, 0.28);
     }
 
     [data-theme="light"] .cta.primary {
-      background: linear-gradient(135deg, #dcfce7, #dbeafe);
-      border-color: rgba(4, 120, 87, 0.24);
-      color: #0f2e28;
+      background: linear-gradient(135deg, #e5f2e9, #f5ead7);
+      border-color: rgba(26, 92, 58, 0.24);
+      color: #143726;
     }
 
     [data-theme="light"] .nav-links a.active {
-      background: #dcfce7;
-      border-color: rgba(4, 120, 87, 0.24);
-      color: #065f46;
+      background: #e5f2e9;
+      border-color: rgba(26, 92, 58, 0.24);
+      color: #1a5c3a;
     }
 
     [data-theme="light"] .stack-summary {
-      background: linear-gradient(180deg, #dce7f5 0%, #ccdced 100%);
-      border: 1px solid rgba(29, 78, 216, 0.16);
-      box-shadow: inset 0 1px 0 rgba(255,255,255,0.75);
+      background: linear-gradient(180deg, #efe4d1 0%, #e6d7bf 100%);
+      border: 1px solid rgba(154, 90, 18, 0.16);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.7);
     }
 
     [data-theme="light"] .stack-layer {
-      background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(241,246,252,0.98));
-      border: 1px solid rgba(29, 78, 216, 0.14);
-      box-shadow: 0 6px 14px rgba(37, 99, 235, 0.05);
+      background: linear-gradient(180deg, rgba(255,252,247,0.98), rgba(247,240,229,0.98));
+      border: 1px solid rgba(123, 92, 51, 0.14);
+      box-shadow: 0 6px 14px rgba(91, 67, 36, 0.05);
     }
 
     [data-theme="light"] .stack-layer strong {
-      color: #0f1f38;
+      color: #2b1e10;
     }
 
     [data-theme="light"] .stack-layer span {
-      color: #334155;
+      color: #5b5349;
     }
 
     [data-theme="light"] .eyebrow {
-      background: #dcfce7;
-      border-color: rgba(4, 120, 87, 0.2);
-      color: #047857;
+      background: #e5f2e9;
+      border-color: rgba(26, 92, 58, 0.2);
+      color: #1a5c3a;
     }
 
     * { box-sizing: border-box; }
@@ -1410,15 +1432,27 @@
 
   <script>
     (function () {
-      var themeKey = 'ai-stack-visual-guide-theme';
+      var themeKey = 'ai-stack-visual-guide-theme-v2';
       var themeToggle = document.getElementById('themeToggle');
+      var themeColorMeta = document.querySelector('meta[name="theme-color"]');
       var savedTheme = localStorage.getItem(themeKey) || 'dark';
-      document.documentElement.setAttribute('data-theme', savedTheme);
+
+      function applyTheme(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        if (themeColorMeta) {
+          themeColorMeta.setAttribute('content', theme === 'dark' ? '#07101d' : '#f7f4ee');
+        }
+        if (themeToggle) {
+          themeToggle.textContent = theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
+        }
+      }
+
+      applyTheme(savedTheme);
 
       themeToggle.addEventListener('click', function () {
         var current = document.documentElement.getAttribute('data-theme') || 'dark';
         var next = current === 'dark' ? 'light' : 'dark';
-        document.documentElement.setAttribute('data-theme', next);
+        applyTheme(next);
         localStorage.setItem(themeKey, next);
       });
 
